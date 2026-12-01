@@ -1,0 +1,27 @@
+# Olive Branch Bakes — Phase 3 Variant Card
+
+## Assigned Digits
+- Third-to-last digit: 3
+- Second-to-last digit: 9
+- Last digit: 0
+
+## Seasonal Item — S3
+**Sweet Potato Pie**
+
+The application must include Sweet Potato Pie as a seasonal menu item.
+
+## Operations Rule — O5
+**Quantity Limits**
+
+- Guest customers may order a maximum of 6 units of each item.
+- Signed-in customers may order a maximum of 24 units of each item.
+- The application must validate quantities and display an appropriate message when a limit is exceeded.
+
+## Pricing Rule — P1
+**Baker’s Dozen Discount**
+
+- For eligible cookies and muffins, every 13 units earns one unit free.
+- The discount is calculated using the item’s price at the time of the order.
+- The discount must be applied before calculating sales tax.
+- Sales tax is 8.5%.
+- Monetary calculations must use decimal values and be rounded appropriately when saved or displayed.
