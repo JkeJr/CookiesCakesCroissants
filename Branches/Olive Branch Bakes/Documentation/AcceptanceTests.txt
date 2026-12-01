@@ -1,0 +1,115 @@
+OLIVE BRANCH BAKES — PHASE 3 ACCEPTANCE TESTS
+
+Project: Olive Branch Bakes
+Variant: 390
+Testing period: October 25–27, 2026
+
+==================================================
+SCHEDULING SERVICE TESTS
+==================================================
+
+ST-01: Guest orders 6 of one item
+Expected: Order is accepted.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-02: Guest orders 7 of one item
+Expected: Order is rejected with a guest quantity-limit message.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-03: Signed-in customer orders 24 of one item
+Expected: Order is accepted.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-04: Signed-in customer orders 25 of one item
+Expected: Order is rejected with a signed-in quantity-limit message.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-05: Pickup is less than 24 hours away
+Expected: Order is rejected.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-06: Pickup is December 25
+Expected: Order is rejected.
+Actual: Reported as passing.
+Status: Pass (reported by user)
+
+ST-07: Pickup is more than 30 days away
+Expected: Order is rejected.
+Actual: Not tested.
+Status: Not tested.
+
+ST-08: Pickup is Thanksgiving Day
+Expected: Order is rejected.
+Actual: Not tested.
+Status: Not tested.
+
+==================================================
+REQUIRED END-TO-END ACCEPTANCE TESTS
+==================================================
+
+T1: Guest orders 2 sourdough loaves, 6 cookies, and 1 apple pie, with pickup three days later.
+Expected: Order succeeds with correct totals and confirmation number.
+Actual: Not recorded.
+Status: Not tested.
+
+T2: Order below the applicable pricing threshold.
+Expected: Pricing follows the assignment rules.
+Actual: Not recorded.
+Status: Not tested.
+
+T3: Order exactly at the applicable pricing threshold.
+Expected: Pricing follows the assignment rules.
+Actual: Not recorded.
+Status: Not tested.
+
+T4: Order above the applicable pricing threshold or repeat-order condition.
+Expected: Pricing follows the assignment rules.
+Actual: Not recorded.
+Status: Not tested.
+
+T5: Compare the same cart as a guest and signed-in customer.
+Expected: Correct totals and account-specific rules.
+Actual: Not recorded.
+Status: Not tested.
+
+T6: Test the required operations quantity limit.
+Expected: A quantity within the limit is accepted.
+Actual: Not recorded.
+Status: Not tested.
+
+T7: Order one unit beyond the operations quantity limit.
+Expected: Order is rejected.
+Actual: Not recorded.
+Status: Not tested.
+
+T8: Attempt to order sweet potato pie outside its season.
+Expected: Order is rejected.
+Actual: Not recorded.
+Status: Not tested.
+
+T9: Test an empty cart, zero quantity, and invalid text quantity.
+Expected: Invalid submissions are handled safely.
+Actual: Not recorded.
+Status: Not tested.
+
+T10: Attempt pickup on December 25.
+Expected: Order is rejected.
+Actual: Not recorded.
+Status: Not tested.
+
+==================================================
+PRICING RULE
+==================================================
+
+390 uses the baker's-dozen rule: every complete group of 13 cookie or muffin units earns a discount equal to one unit's price.
+
+Sales tax is 8.5% of the subtotal after discounts plus fees.
+
+For pricing tests, record the actual menu prices, subtotal, discount, fees, tax, and final total.
+
+
