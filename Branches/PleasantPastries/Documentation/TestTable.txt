@@ -1,0 +1,98 @@
+﻿# Olive Branch Bakes — Test Table
+
+## Hand-Calculated Pricing Baselines
+
+Tax rate: 8.5%
+
+| Test ID | Scenario | Subtotal Before Discount | Discount | Fees | Taxable Amount | Expected Tax | Expected Total |
+|---|---|---:|---:|---:|---:|---:|---:|
+| P-01 | 2 sourdough loaves at $7.50 each | $15.00 | $0.00 | $0.00 | $15.00 | $1.28 | $16.28 |
+| P-02 | 6 chocolate chip cookies at $2.25 each | $13.50 | $0.00 | $0.00 | $13.50 | $1.15 | $14.65 |
+| P-03 | 1 apple pie at $22.00 | $22.00 | $0.00 | $0.00 | $22.00 | $1.87 | $23.87 |
+| P-04 | 1 blueberry muffin at $3.00 | $3.00 | $0.00 | $0.00 | $3.00 | $0.26 | $3.26 |
+
+## Calculation Rules
+
+1. Calculate each line total using unit price multiplied by quantity.
+2. Add line totals to calculate the subtotal.
+3. Apply discounts and then fees.
+4. Calculate tax on the discounted subtotal plus fees.
+5. Calculate the final total by adding the discounted subtotal, fees, and tax.
+6. Round currency values to two decimal places for display and saving.
+
+## Notes
+
+These are baseline calculations before special promotions are applied. Additional tests will cover the cookie and muffin promotion, seasonal products, pickup restrictions, and pie capacity.
+
+## T1 — Combined Guest Checkout Baseline
+
+**Scenario:** Guest checkout with pickup three days after ordering.
+
+| Item | Quantity | Unit Price | Line Total |
+|---|---:|---:|---:|
+| Sourdough Loaf | 2 | $7.50 | $15.00 |
+| Chocolate Chip Cookie | 6 | $2.25 | $13.50 |
+| Apple Pie | 1 | $22.00 | $22.00 |
+| **Subtotal** | | | **$50.50** |
+| Discount | | | $0.00 |
+| Fees | | | $0.00 |
+| Tax (8.5%) | | | $4.29 |
+| **Expected Total** | | | **$54.79** |
+
+Expected result: order accepted if the selected pickup date is valid and capacity is available. No customer account is required for guest checkout.
+
+## P1 — Every 13th Cookie or Muffin Unit Is Free
+
+Assume a single eligible product, no other discounts, and no fees.
+
+| Test | Quantity | Paid Units | Discount | Expected Subtotal After Discount |
+|---|---:|---:|---:|---:|
+| P1-01 | 12 | 12 | $0.00 | 12 × unit price |
+| P1-02 | 13 | 12 | 1 × unit price | 12 × unit price |
+| P1-03 | 14 | 13 | 1 × unit price | 13 × unit price |
+| P1-04 | 26 | 24 | 2 × unit price | 24 × unit price |
+
+The free-unit rule applies separately to each eligible cookie or muffin product. It does not apply to bread, pies, cakes, or other categories.
+
+## O1 — Sweet Potato Pie Daily Capacity
+
+The daily limit is 12 sweet potato pies across all orders for a pickup date.
+
+| Test | Already Reserved | Requested | Expected Result |
+|---|---:|---:|---|
+| O1-01 | 0 | 12 | Accept; 0 remaining |
+| O1-02 | 0 | 13 | Reject; capacity exceeded |
+| O1-03 | 10 | 2 | Accept; 0 remaining |
+| O1-04 | 10 | 3 | Reject; 2 remaining before request |
+| O1-05 | 12 | 1 | Reject; 0 remaining |
+
+## Pickup-Date Validation
+
+| Test | Scenario | Expected Result |
+|---|---|---|
+| DATE-01 | Pickup less than 24 hours after order | Reject |
+| DATE-02 | Pickup exactly 24 hours after order | Accept if all other rules pass |
+| DATE-03 | Pickup more than 30 days ahead | Reject |
+| DATE-04 | Pickup on Thanksgiving | Reject |
+| DATE-05 | Pickup on December 25 | Reject |
+| DATE-06 | Pickup on a valid date three days ahead | Accept if capacity is available |
+
+## Calculation Rules
+
+1. Calculate each line using decimal arithmetic.
+2. Calculate the subtotal from all line totals.
+3. Apply discounts before fees.
+4. Calculate tax at 8.5% on the discounted subtotal plus fees.
+5. Calculate the total as discounted subtotal + fees + tax.
+6. Round monetary values to two decimal places only when displaying or saving them.
+7. Block checkout when the cart is empty or the pickup date is invalid.
+
+
+
+## O1 — Daily Pie Pickup Capacity Tests
+
+| Test | Existing Pies | Requested Pies | Expected Result | Actual Result |
+|---|---:|---:|---|---|
+| O1-01 | 10 | 2 | Accept | Passed |
+| O1-02 | 10 | 3 | Reject | Passed |
+| O1-03 | 12 | 1 | Reject | Passed |
