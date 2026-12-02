@@ -1,0 +1,10 @@
+﻿- WelcomeForm opens CustomerOrderForm.
+- WelcomeForm opens AccountForm.
+- WelcomeForm opens AdminLoginForm.
+- CustomerOrderForm can return to WelcomeForm.
+- AccountForm can return to WelcomeForm.
+- CustomerOrderForm will open OrderSummaryForm.
+- OrderSummaryForm can return to CustomerOrderForm.
+- AdminLoginForm opens AdminConsoleForm.
+- AdminLoginForm can return to WelcomeForm.
+- AdminConsoleForm can return to AdminLoginForm.
