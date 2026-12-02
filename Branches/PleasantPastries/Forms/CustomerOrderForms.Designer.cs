@@ -1,6 +1,6 @@
 ﻿namespace OliveBranchBakes.Forms
 {
-    partial class CustomerOrderForm
+    partial class DalyCustomerOrderForm
     {
         /// <summary>
         /// Required designer variable.

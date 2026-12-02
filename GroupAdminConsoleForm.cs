@@ -1,5 +1,7 @@
 //using OliveBranchBakes;
 
+using OliveBranchBakes;
+
 namespace CookiesCakesCroissants
 {
     public partial class GroupAdminConsoleForm : Form
@@ -13,6 +15,12 @@ namespace CookiesCakesCroissants
         {
             this.Hide();
             new OliveBranchBakes.PayesWelcomeForm().Show();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            new WelcomeFormR().Show();
         }
     }
 }

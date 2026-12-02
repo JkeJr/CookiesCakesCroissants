@@ -29,25 +29,39 @@
         private void InitializeComponent()
         {
             btnPayes = new Button();
+            button2 = new Button();
             SuspendLayout();
             // 
             // btnPayes
             // 
-            btnPayes.Location = new Point(12, 158);
+            btnPayes.Location = new Point(14, 211);
+            btnPayes.Margin = new Padding(3, 4, 3, 4);
             btnPayes.Name = "btnPayes";
-            btnPayes.Size = new Size(229, 158);
+            btnPayes.Size = new Size(262, 211);
             btnPayes.TabIndex = 0;
             btnPayes.Text = "Scones N Sweets";
             btnPayes.UseVisualStyleBackColor = true;
             btnPayes.Click += button1_Click;
             // 
-            // Form1
+            // button2
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            button2.Location = new Point(282, 211);
+            button2.Name = "button2";
+            button2.Size = new Size(262, 211);
+            button2.TabIndex = 1;
+            button2.Text = "Pleasant Pastries";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
+            // 
+            // GroupAdminConsoleForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(914, 600);
+            Controls.Add(button2);
             Controls.Add(btnPayes);
-            Name = "Form1";
+            Margin = new Padding(3, 4, 3, 4);
+            Name = "GroupAdminConsoleForm";
             Text = "Form1";
             ResumeLayout(false);
         }
@@ -55,5 +69,6 @@
         #endregion
 
         private Button btnPayes;
+        private Button button2;
     }
 }
