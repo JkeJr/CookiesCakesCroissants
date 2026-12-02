@@ -1,6 +1,27 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyAdministratorConsoleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyAdministratorLoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyBakeryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyCustomerAccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyCustomerOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyOrderSummaryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Branches\DalyOliveBranchBakes\Forms\DalyWelcomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Branches\PleasantPastries\Forms\AccountForm.cs">
       <SubType>Form</SubType>
     </Compile>

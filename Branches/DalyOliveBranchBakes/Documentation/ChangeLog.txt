@@ -1,0 +1,30 @@
+OLIVE BRANCH BAKES — PHASE 3 CHANGE LOG
+
+Project: Olive Branch Bakes
+Variant: 390
+
+
+CHANGE 1: Repository Setup
+Date: October 26, 2026
+Change: Added project files and repository configuration files, including .gitattributes and .gitignore.
+Reason: To establish version control and manage project files appropriately.
+Evidence: Git history includes "Add project files" and "Add .gitattributes and .gitignore."
+
+CHANGE 2: Order Confirmation Numbering
+Date: October 27, 2026
+Change: Updated daily order confirmation numbering.
+Reason: To generate confirmation numbers using the OBB-YYMMDD-### format.
+Evidence: Git history includes "Improve daily order confirmation numbering."
+
+CHANGE 3: Scheduling Validation Review
+Date: October 27, 2026
+Change: Reviewed scheduling rules for quantity limits and pickup restrictions.
+Reason: To enforce guest and signed-in customer quantity limits, minimum pickup notice, maximum advance scheduling, and holiday closures.
+Evidence: SchedulingService.cs and reported scheduling test results.
+
+CHANGE 4: Pricing Rule Review
+Date: October 27, 2026
+Change: Reviewed baker's-dozen discount and sales tax calculations.
+Reason: To implement the Variant 390 rule and calculate 8.5% sales tax.
+Evidence: PricingService.cs.
+

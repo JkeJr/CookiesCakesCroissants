@@ -1,0 +1,6 @@
+Cream #FFF8EB — page background
+Olive green #4F6038 — primary buttons and headings
+Warm brown #513B2C — body text
+Honey gold #D7AB50 — secondary buttons with brown text
+Seasonal terracotta #934F40 — restrained prototype notice
+Segoe UI 12pt body; 25pt screen title; controls at least 44 logical pixels high.

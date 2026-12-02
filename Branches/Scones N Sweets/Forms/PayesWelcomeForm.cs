@@ -1,4 +1,5 @@
-﻿using OliveBranchBakes.Forms;
+﻿using CookiesCakesCroissants;
+using OliveBranchBakes.Forms;
 using OliveBranchBakes.Forms.Login;
 using OliveBranchBakes.Objects.Customers;
 using System;
@@ -17,8 +18,13 @@ namespace OliveBranchBakes
         
         public PayesWelcomeForm()
         {
+            this.FormClosed += new FormClosedEventHandler(PayesWelcomeForm_FormClosed);
             InitializeComponent();
             Current = this;
+        }
+        void PayesWelcomeForm_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            GroupAdminConsoleForm.globalAdminForm.Show();
         }
 
         private void btnGuest_Click(object sender, EventArgs e)

@@ -1,3 +1,4 @@
+using CookiesCakesCroissants;
 using OliveBranchBakes.Forms;
 
 namespace OliveBranchBakes
@@ -6,7 +7,12 @@ namespace OliveBranchBakes
     {
         public WelcomeFormR()
         {
+            this.FormClosed += new FormClosedEventHandler(Form1_FormClosed);
             InitializeComponent();
+        }
+        void Form1_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            GroupAdminConsoleForm.globalAdminForm.Show();
         }
 
         private void btnBrowseBakery_Click(object sender, EventArgs e)
