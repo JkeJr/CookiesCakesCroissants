@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CookiesCakesCroissants")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5165848ca9f62072db03f014f8cf12e2771196b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c8d9c7caed72ba33cb9fdff5e4529af4ec78f1da")]
 [assembly: System.Reflection.AssemblyProductAttribute("CookiesCakesCroissants")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CookiesCakesCroissants")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

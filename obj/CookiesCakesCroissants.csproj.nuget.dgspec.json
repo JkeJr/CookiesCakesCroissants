@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj": {}
+    "C:\\Users\\784517\\Documents\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj": {}
   },
   "projects": {
-    "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj": {
+    "C:\\Users\\784517\\Documents\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj",
+        "projectUniqueName": "C:\\Users\\784517\\Documents\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj",
         "projectName": "CookiesCakesCroissants",
-        "projectPath": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj",
-        "packagesPath": "C:\\Users\\jacob\\.nuget\\packages\\",
-        "outputPath": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\obj\\",
+        "projectPath": "C:\\Users\\784517\\Documents\\CookiesCakesCroissants\\CookiesCakesCroissants.csproj",
+        "packagesPath": "C:\\Users\\784517\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\784517\\Documents\\CookiesCakesCroissants\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\jacob\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\784517\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0-windows": {
@@ -71,7 +71,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
