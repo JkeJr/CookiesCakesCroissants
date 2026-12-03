@@ -1,12 +1,4 @@
 C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.AdminConsoleForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Admin.ItemCreateForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Login.CreateAccountForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Login.CustomerHomeForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.LoginForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.OliveBranchBakesForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.OrderForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Payment.PaymentEntryForm.resources
-C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.Form1.resources
 C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.csproj.GenerateResource.cache
 C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.AssemblyInfoInputs.cache
@@ -70,3 +62,32 @@ D:\Backup\Documents\School\Faulkner\CS3388 Object Oriented Programming\Projects\
 D:\Backup\Documents\School\Faulkner\CS3388 Object Oriented Programming\Projects\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.genruntimeconfig.cache
 D:\Backup\Documents\School\Faulkner\CS3388 Object Oriented Programming\Projects\CookiesCakesCroissants\obj\Debug\net10.0-windows\ref\CookiesCakesCroissants.dll
 D:\Backup\Documents\School\Faulkner\CS3388 Object Oriented Programming\Projects\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesC.C5551398.Up2Date
+C:\Users\784517\Documents\CookiesCakesCroissants\bin\Debug\net10.0-windows\CookiesCakesCroissants.runtimeconfig.dev.json
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyAdministratorConsoleForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyAdministratorLoginForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyBakeryForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyCustomerAccountForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyCustomerOrderForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyOrderSummaryForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.DalyWelcomeForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.AccountForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.AddProductForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.AdminLoginForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.CustomerDashboardForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.CustomerManagementForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.CustomerOrderForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.EditCustomerForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.OrderConfirmationForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.OrderManagementForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.OrderSummaryForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.ProductManagementForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.WelcomeFormR.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.PayesAdminConsoleForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Admin.PayesItemCreateForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Login.PayesCreateAccountForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Login.PayesCustomerHomeForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.PayesLoginForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.PayesOrderForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\OliveBranchBakes.Forms.Payment.PayesPaymentEntryForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesCakesCroissants.GroupAdminConsoleForm.resources
+C:\Users\784517\Documents\CookiesCakesCroissants\obj\Debug\net10.0-windows\CookiesC.C5551398.Up2Date
