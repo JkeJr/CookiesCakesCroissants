@@ -1,0 +1,65 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Text;
+using System.Windows.Forms;
+
+namespace CookiesCakesCroissants
+{
+    public partial class LoginForm : Form
+    {
+        public LoginForm()
+        {
+            InitializeComponent();
+        }
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            // Get the entered username and password.
+            string username = txtUserName.Text.Trim();
+            string password = txtPassword.Text;
+
+            // Check for empty fields.
+            if (string.IsNullOrWhiteSpace(username) ||
+                string.IsNullOrWhiteSpace(password))
+            {
+                MessageBox.Show("Please enter your username and password.",
+                    "Missing Information",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
+                return;
+            }
+
+            // Validate credentials using AdminAccountManager.
+            if (AdminAccountManager.Login(username, password))
+            {
+                MessageBox.Show("Login successful!",
+                    "Welcome",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                // Return successful authentication to Program.cs.
+                this.DialogResult = DialogResult.OK;
+                this.Close();
+            }
+            else
+            {
+                MessageBox.Show("Incorrect username or password.",
+                    "Login Failed",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+
+                txtPassword.Clear();
+                txtPassword.Focus();
+
+            }
+        }
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+    }
+}
