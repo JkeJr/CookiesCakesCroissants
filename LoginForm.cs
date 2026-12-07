@@ -16,6 +16,7 @@ namespace CookiesCakesCroissants
         {
             InitializeComponent();
         }
+        public string LoggedInUsername { get; private set; }
 
         public DialogResult BranchLogin(BranchEnums branch)
         {
@@ -56,6 +57,7 @@ namespace CookiesCakesCroissants
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
 
+                LoggedInUsername = username;
                 // Return successful authentication to Program.cs.
                 this.DialogResult = DialogResult.OK;
                 this.Close();

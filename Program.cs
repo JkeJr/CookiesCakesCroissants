@@ -36,6 +36,7 @@ namespace CookiesCakesCroissants
                         mainForm.Close();
                         return;
                     }
+                    mainForm.SetUsername(login.LoggedInUsername);
                 }
             };
 
