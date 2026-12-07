@@ -10,11 +10,21 @@ namespace CookiesCakesCroissants
 {
     public partial class LoginForm : Form
     {
+        private BranchEnums? LoginBranch;
+
         public LoginForm()
         {
             InitializeComponent();
         }
         public string LoggedInUsername { get; private set; }
+
+        public DialogResult BranchLogin(BranchEnums branch)
+        {
+            LoginBranch = branch;
+            this.ShowDialog();
+
+            return this.DialogResult;
+        }
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
@@ -35,7 +45,12 @@ namespace CookiesCakesCroissants
             }
 
             // Validate credentials using AdminAccountManager.
-            if (AdminAccountManager.Login(username, password))
+
+            // check if we're logging into a specific branch
+            bool success = (LoginBranch == null) ? 
+                AdminAccountManager.Login(username, password) :                 // if general
+                AdminAccountManager.Login(username, password, LoginBranch);     // if specific branch
+            if (success)
             {
                 MessageBox.Show("Login successful!",
                     "Welcome",
