@@ -14,6 +14,7 @@ namespace CookiesCakesCroissants
 
         public LoginForm()
         {
+            this.DialogResult = DialogResult.Cancel;
             InitializeComponent();
         }
         public string LoggedInUsername { get; private set; }

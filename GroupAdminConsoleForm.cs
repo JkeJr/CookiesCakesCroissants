@@ -65,22 +65,19 @@ namespace CookiesCakesCroissants
             {
                 lblUserName.Text = "";
 
-                using (AdminChecker checker = new AdminChecker())
+                DialogResult result = MessageBox.Show("Before you can access, login is required", "Login Required", 
+                                                        MessageBoxButtons.OKCancel);
+                if (result != DialogResult.OK)
                 {
-                    DialogResult result = checker.ShowDialog(this);
-
-                    if (result != DialogResult.OK)
-                    {
-                        this.Close();
-                        return;
-                    }
+                    this.Close();
+                    return;
                 }
 
                 using (LoginForm login = new LoginForm())
                 {
-                    DialogResult result = login.ShowDialog(this);
+                    DialogResult loginResult = login.ShowDialog(this);
 
-                    if (result == DialogResult.OK)
+                    if (loginResult == DialogResult.OK)
                     {
                         SetUsername(login.LoggedInUsername);
                     }
