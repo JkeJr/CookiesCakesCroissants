@@ -1,22 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Robertson\\CookiesCakesCroissants\\",
+  "WorkspaceRootPath": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|d:\\backup\\documents\\school\\faulkner\\cs3388 object oriented programming\\projects\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|d:\\backup\\documents\\school\\faulkner\\cs3388 object oriented programming\\projects\\cookiescakescroissants\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\adminaccounts.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:adminaccounts.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|d:\\backup\\documents\\school\\faulkner\\cs3388 object oriented programming\\projects\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,56 +22,48 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AdminAccounts.txt",
-              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccounts.txt",
-              "RelativeDocumentMoniker": "AdminAccounts.txt",
-              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccounts.txt",
-              "RelativeToolTip": "AdminAccounts.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-12-05T06:26:10.624Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AdminAccountManager.cs",
-              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
-              "RelativeDocumentMoniker": "AdminAccountManager.cs",
-              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
-              "RelativeToolTip": "AdminAccountManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T15:53:14.289Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "GroupAdminConsoleForm.cs",
-              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
-              "RelativeDocumentMoniker": "GroupAdminConsoleForm.cs",
-              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
-              "RelativeToolTip": "GroupAdminConsoleForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAWwBYAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T14:33:57.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-07T01:09:04.974Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "GroupAdminConsoleForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
+              "Title": "GroupAdminConsoleForm.cs",
+              "DocumentMoniker": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
               "RelativeDocumentMoniker": "GroupAdminConsoleForm.cs",
-              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs [Design]",
+              "ToolTip": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
+              "RelativeToolTip": "GroupAdminConsoleForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T01:06:03.378Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GroupAdminConsoleForm.cs [Design]",
+              "DocumentMoniker": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
+              "RelativeDocumentMoniker": "GroupAdminConsoleForm.cs",
+              "ToolTip": "D:\\Backup\\Documents\\School\\Faulkner\\CS3388 Object Oriented Programming\\Projects\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs [Design]",
               "RelativeToolTip": "GroupAdminConsoleForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T14:50:37.617Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-12-07T01:05:59.293Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
             }
           ]
         }

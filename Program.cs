@@ -18,26 +18,20 @@ namespace CookiesCakesCroissants
             // Wait until the main form appears.
             mainForm.Shown += (sender, e) =>
             {
-                // Display AdminChecker in front of the main form.
-                using (AdminChecker checker = new AdminChecker())
+                DialogResult result = MessageBox.Show("Before you can access, login is required", "Login Required", MessageBoxButtons.OKCancel);
+                if (result != DialogResult.OK)
                 {
-                    DialogResult result = checker.ShowDialog(mainForm);
-
-                    // Cancel closes the entire application.
-                    if (result != DialogResult.OK)
-                    {
-                        mainForm.Close();
-                        return;
-                    }
+                    mainForm.Close();
+                    return;
                 }
 
                 // OK opens your existing LoginForm.
                 using (LoginForm login = new LoginForm())
                 {
-                    DialogResult result = login.ShowDialog(mainForm);
+                    DialogResult loginResult = login.ShowDialog(mainForm);
 
                     // Exit if login is cancelled or unsuccessful.
-                    if (result != DialogResult.OK)
+                    if (loginResult != DialogResult.OK)
                     {
                         mainForm.Close();
                         return;
