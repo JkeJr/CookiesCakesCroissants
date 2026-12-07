@@ -14,6 +14,7 @@ namespace CookiesCakesCroissants
         {
             InitializeComponent();
         }
+        public string LoggedInUsername { get; private set; }
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
@@ -41,6 +42,7 @@ namespace CookiesCakesCroissants
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
 
+                LoggedInUsername = username;
                 // Return successful authentication to Program.cs.
                 this.DialogResult = DialogResult.OK;
                 this.Close();

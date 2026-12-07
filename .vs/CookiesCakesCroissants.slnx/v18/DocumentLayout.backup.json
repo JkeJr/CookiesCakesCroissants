@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Robertson\\CookiesCakesCroissants\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:groupadminconsoleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\adminaccounts.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:adminaccounts.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|c:\\users\\robertson\\cookiescakescroissants\\adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A895C4B-C007-9FE5-D5A7-8B569F24C5CE}|CookiesCakesCroissants.csproj|solutionrelative:adminaccountmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,48 +34,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:07:55.086Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "AdminAccounts.txt",
               "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccounts.txt",
               "RelativeDocumentMoniker": "AdminAccounts.txt",
               "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccounts.txt",
               "RelativeToolTip": "AdminAccounts.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-12-05T06:26:10.624Z"
+              "WhenOpened": "2026-12-05T06:26:10.624Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AdminAccountManager.cs",
-              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
-              "RelativeDocumentMoniker": "AdminAccountManager.cs",
-              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
-              "RelativeToolTip": "AdminAccountManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T15:53:14.289Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "GroupAdminConsoleForm.cs",
               "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
               "RelativeDocumentMoniker": "GroupAdminConsoleForm.cs",
               "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
               "RelativeToolTip": "GroupAdminConsoleForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T14:33:57.081Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "GroupAdminConsoleForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\GroupAdminConsoleForm.cs",
               "RelativeDocumentMoniker": "GroupAdminConsoleForm.cs",
@@ -76,6 +85,32 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T14:50:37.617Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminAccountManager.cs",
+              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
+              "RelativeDocumentMoniker": "AdminAccountManager.cs",
+              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\AdminAccountManager.cs",
+              "RelativeToolTip": "AdminAccountManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T15:53:14.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Robertson\\CookiesCakesCroissants\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Robertson\\CookiesCakesCroissants\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:08:07.751Z",
+              "EditorCaption": ""
             }
           ]
         }

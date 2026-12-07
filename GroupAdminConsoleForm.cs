@@ -35,5 +35,51 @@ namespace CookiesCakesCroissants
             this.Hide();
             new DalyWelcomeForm().Show();
         }
+
+        public void SetUsername(string username)
+        {
+            lblUserName.Text = $"Welcome, {username}";
+        }
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            DialogResult confirm = MessageBox.Show
+                (
+                 "Are you sure you want to log out?",
+                 "Confirm Logout",
+                  MessageBoxButtons.YesNo,
+                  MessageBoxIcon.Question
+                );
+
+            if (confirm == DialogResult.Yes)
+            {
+                lblUserName.Text = "";
+
+                using (AdminChecker checker = new AdminChecker())
+                {
+                    DialogResult result = checker.ShowDialog(this);
+
+                    if (result != DialogResult.OK)
+                    {
+                        this.Close();
+                        return;
+                    }
+                }
+
+                using (LoginForm login = new LoginForm())
+                {
+                    DialogResult result = login.ShowDialog(this);
+
+                    if (result == DialogResult.OK)
+                    {
+                        SetUsername(login.LoggedInUsername);
+                    }
+                    else
+                    {
+                        this.Close();
+                    }
+                }
+            }
+        }
     }
 }
