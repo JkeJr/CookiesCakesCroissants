@@ -48,7 +48,7 @@ namespace CookiesCakesCroissants
             // Validate credentials using AdminAccountManager.
 
             // check if we're logging into a specific branch
-            bool success = (LoginBranch == null) ? 
+            bool success = (LoginBranch == null) ?
                 AdminAccountManager.Login(username, password) :                 // if general
                 AdminAccountManager.Login(username, password, LoginBranch);     // if specific branch
             if (success)
@@ -78,6 +78,11 @@ namespace CookiesCakesCroissants
         private void btnCancel_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void lblAdmin_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
