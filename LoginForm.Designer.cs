@@ -122,7 +122,7 @@
             txtUserName.Name = "txtUserName";
             txtUserName.Size = new Size(271, 44);
             txtUserName.TabIndex = 5;
-            txtUserName.TextChanged += this.txtUserName_TextChanged;
+            //txtUserName.TextChanged += this.txtUserName_TextChanged;
             // 
             // txtPassword
             // 
@@ -136,7 +136,7 @@
             txtPassword.Size = new Size(271, 44);
             txtPassword.TabIndex = 6;
             txtPassword.UseSystemPasswordChar = true;
-            txtPassword.TextChanged += this.txtPassword_TextChanged;
+            //txtPassword.TextChanged += this.txtPassword_TextChanged;
             // 
             // LoginForm
             // 
@@ -154,7 +154,7 @@
             Margin = new Padding(6, 6, 6, 6);
             Name = "LoginForm";
             Text = "LoginForm";
-            Load += this.LoginForm_Load;
+            //Load += this.LoginForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }

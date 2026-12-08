@@ -17,10 +17,14 @@ namespace CookiesCakesCroissants
             this.DialogResult = DialogResult.Cancel;
             InitializeComponent();
         }
-        public string LoggedInUsername { get; private set; }
+        public Branch? LoggedInUser { get; private set; }
 
-        public DialogResult BranchLogin(BranchEnums branch)
+        public DialogResult BranchLogin(BranchEnums branch, Branch user)
         {
+            // Autofill info if logging into a branch
+            txtUserName.Text = user.Username;
+            txtPassword.Text = user.Password;
+
             LoginBranch = branch;
             this.ShowDialog();
 
@@ -47,18 +51,18 @@ namespace CookiesCakesCroissants
 
             // Validate credentials using AdminAccountManager.
 
+
             // check if we're logging into a specific branch
-            bool success = (LoginBranch == null) ?
+            LoggedInUser = (LoginBranch == null) ?
                 AdminAccountManager.Login(username, password) :                 // if general
                 AdminAccountManager.Login(username, password, LoginBranch);     // if specific branch
-            if (success)
+            if (LoggedInUser != null)
             {
                 MessageBox.Show("Login successful!",
                     "Welcome",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Information);
 
-                LoggedInUsername = username;
                 // Return successful authentication to Program.cs.
                 this.DialogResult = DialogResult.OK;
                 this.Close();

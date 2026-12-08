@@ -68,7 +68,7 @@ namespace CookiesCakesCroissants
         /// <param name="username"></param>
         /// <param name="password"></param>
         /// <returns>True if valid Login info, false if invalid</returns>
-        public static bool Login(string username, string password)
+        public static Branch Login(string username, string password)
         {
             List<Branch> accounts = GetAdminAccounts();
             
@@ -76,20 +76,20 @@ namespace CookiesCakesCroissants
             foreach (Branch account in accounts)
                 // automatically fails if the username is not correct, as multiple people can have the same password
                 if (username == account.Username && password == account.Password)
-                    return true;
+                    return account;
 
-            return false;
+            return null;
         }
-        public static bool Login(string username, string password, BranchEnums? branch)
+        public static Branch Login(string username, string password, BranchEnums? branch)
         {
             List<Branch> accounts = GetAdminAccounts();
             // check each password in the list of admin accounts
             foreach (Branch account in accounts)
                 // automatically fails if the username is not correct, as multiple people can have the same password
                 if (branch == account.Type && username == account.Username && password == account.Password)
-                    return true;
+                    return account;
 
-            return false;
+            return null;
         }
     }
 }

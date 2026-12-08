@@ -9,6 +9,7 @@ namespace CookiesCakesCroissants
     public partial class GroupAdminConsoleForm : Form
     {
         public static GroupAdminConsoleForm globalAdminForm;
+        private Branch User;
 
         public GroupAdminConsoleForm()
         {
@@ -18,7 +19,7 @@ namespace CookiesCakesCroissants
 
         private void button1_Click(object sender, EventArgs e)
         {
-            DialogResult result = new LoginForm().BranchLogin(BranchEnums.SconesNSweets);
+            DialogResult result = new LoginForm().BranchLogin(BranchEnums.SconesNSweets, User);
             if (result == DialogResult.OK)
             {
                 this.Hide();
@@ -28,7 +29,7 @@ namespace CookiesCakesCroissants
 
         private void button2_Click(object sender, EventArgs e)
         {
-            DialogResult result = new LoginForm().BranchLogin(BranchEnums.PleasantPastries);
+            DialogResult result = new LoginForm().BranchLogin(BranchEnums.PleasantPastries, User);
             if (result == DialogResult.OK)
             {
                 this.Hide();
@@ -38,7 +39,7 @@ namespace CookiesCakesCroissants
 
         private void btnDaly_Click(object sender, EventArgs e)
         {
-            DialogResult result = new LoginForm().BranchLogin(BranchEnums.DalyOliveBranchBakes);
+            DialogResult result = new LoginForm().BranchLogin(BranchEnums.DalyOliveBranchBakes, User);
             if (result == DialogResult.OK)
             {
                 this.Hide();
@@ -46,9 +47,10 @@ namespace CookiesCakesCroissants
             }
         }
 
-        public void SetUsername(string username)
+        public void SetUser(Branch branchUser)
         {
-            lblUserName.Text = $"Welcome, {username}";
+            this.User = branchUser;
+            lblUserName.Text = $"Welcome, {User.Username}";
         }
 
         private void btnLogout_Click(object sender, EventArgs e)
@@ -79,7 +81,7 @@ namespace CookiesCakesCroissants
 
                     if (loginResult == DialogResult.OK)
                     {
-                        SetUsername(login.LoggedInUsername);
+                        SetUser(login.LoggedInUser);
                     }
                     else
                     {
