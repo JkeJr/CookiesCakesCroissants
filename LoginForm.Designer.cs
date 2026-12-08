@@ -45,11 +45,11 @@
             btnLogin.FlatStyle = FlatStyle.Flat;
             btnLogin.Font = new Font("Georgia", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLogin.ForeColor = Color.White;
-            btnLogin.Location = new Point(420, 514);
-            btnLogin.Margin = new Padding(6, 6, 6, 6);
+            btnLogin.Location = new Point(258, 321);
+            btnLogin.Margin = new Padding(4, 4, 4, 4);
             btnLogin.Name = "btnLogin";
-            btnLogin.Size = new Size(260, 70);
-            btnLogin.TabIndex = 0;
+            btnLogin.Size = new Size(160, 44);
+            btnLogin.TabIndex = 3;
             btnLogin.Text = "Login";
             btnLogin.UseVisualStyleBackColor = false;
             btnLogin.Click += btnLogin_Click;
@@ -60,10 +60,10 @@
             lblAdmin.BackColor = Color.Transparent;
             lblAdmin.Font = new Font("Georgia", 22F);
             lblAdmin.ForeColor = Color.FromArgb(92, 64, 51);
-            lblAdmin.Location = new Point(74, 36);
-            lblAdmin.Margin = new Padding(6, 0, 6, 0);
+            lblAdmin.Location = new Point(46, 22);
+            lblAdmin.Margin = new Padding(4, 0, 4, 0);
             lblAdmin.Name = "lblAdmin";
-            lblAdmin.Size = new Size(563, 67);
+            lblAdmin.Size = new Size(356, 43);
             lblAdmin.TabIndex = 1;
             lblAdmin.Text = "Administrator Login";
             lblAdmin.Click += lblAdmin_Click;
@@ -76,10 +76,10 @@
             btnCancel.FlatStyle = FlatStyle.Flat;
             btnCancel.Font = new Font("Georgia", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnCancel.ForeColor = Color.FromArgb(92, 64, 51);
-            btnCancel.Location = new Point(45, 514);
-            btnCancel.Margin = new Padding(6, 6, 6, 6);
+            btnCancel.Location = new Point(28, 321);
+            btnCancel.Margin = new Padding(4, 4, 4, 4);
             btnCancel.Name = "btnCancel";
-            btnCancel.Size = new Size(260, 70);
+            btnCancel.Size = new Size(160, 44);
             btnCancel.TabIndex = 2;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = false;
@@ -91,10 +91,10 @@
             lblUser.BackColor = Color.Transparent;
             lblUser.Font = new Font("Georgia", 12F);
             lblUser.ForeColor = Color.FromArgb(92, 64, 51);
-            lblUser.Location = new Point(45, 192);
-            lblUser.Margin = new Padding(6, 0, 6, 0);
+            lblUser.Location = new Point(28, 120);
+            lblUser.Margin = new Padding(4, 0, 4, 0);
             lblUser.Name = "lblUser";
-            lblUser.Size = new Size(161, 38);
+            lblUser.Size = new Size(102, 24);
             lblUser.TabIndex = 3;
             lblUser.Text = "Username";
             // 
@@ -104,10 +104,10 @@
             label2.BackColor = Color.Transparent;
             label2.Font = new Font("Georgia", 12F);
             label2.ForeColor = Color.FromArgb(92, 64, 51);
-            label2.Location = new Point(45, 311);
-            label2.Margin = new Padding(6, 0, 6, 0);
+            label2.Location = new Point(28, 194);
+            label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
-            label2.Size = new Size(153, 38);
+            label2.Size = new Size(95, 24);
             label2.TabIndex = 4;
             label2.Text = "Password";
             // 
@@ -117,12 +117,11 @@
             txtUserName.BorderStyle = BorderStyle.FixedSingle;
             txtUserName.Font = new Font("Georgia", 12F);
             txtUserName.ForeColor = Color.FromArgb(92, 64, 51);
-            txtUserName.Location = new Point(218, 191);
-            txtUserName.Margin = new Padding(6, 6, 6, 6);
+            txtUserName.Location = new Point(134, 119);
+            txtUserName.Margin = new Padding(4, 4, 4, 4);
             txtUserName.Name = "txtUserName";
-            txtUserName.Size = new Size(271, 44);
-            txtUserName.TabIndex = 5;
-            //txtUserName.TextChanged += this.txtUserName_TextChanged;
+            txtUserName.Size = new Size(168, 30);
+            txtUserName.TabIndex = 0;
             // 
             // txtPassword
             // 
@@ -130,20 +129,21 @@
             txtPassword.BorderStyle = BorderStyle.FixedSingle;
             txtPassword.Font = new Font("Georgia", 12F);
             txtPassword.ForeColor = Color.FromArgb(92, 64, 51);
-            txtPassword.Location = new Point(218, 310);
-            txtPassword.Margin = new Padding(6, 6, 6, 6);
+            txtPassword.Location = new Point(134, 194);
+            txtPassword.Margin = new Padding(4, 4, 4, 4);
             txtPassword.Name = "txtPassword";
-            txtPassword.Size = new Size(271, 44);
-            txtPassword.TabIndex = 6;
+            txtPassword.Size = new Size(168, 30);
+            txtPassword.TabIndex = 1;
             txtPassword.UseSystemPasswordChar = true;
-            //txtPassword.TextChanged += this.txtPassword_TextChanged;
             // 
             // LoginForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AcceptButton = btnLogin;
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(252, 243, 227);
-            ClientSize = new Size(735, 640);
+            CancelButton = btnCancel;
+            ClientSize = new Size(452, 400);
             Controls.Add(txtPassword);
             Controls.Add(txtUserName);
             Controls.Add(label2);
@@ -151,10 +151,9 @@
             Controls.Add(btnCancel);
             Controls.Add(lblAdmin);
             Controls.Add(btnLogin);
-            Margin = new Padding(6, 6, 6, 6);
+            Margin = new Padding(4, 4, 4, 4);
             Name = "LoginForm";
             Text = "LoginForm";
-            //Load += this.LoginForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }

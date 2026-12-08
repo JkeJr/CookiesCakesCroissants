@@ -48,10 +48,10 @@
             btnPayes.FlatStyle = FlatStyle.Flat;
             btnPayes.Font = new Font("Georgia", 12F);
             btnPayes.ForeColor = Color.FromArgb(92, 64, 51);
-            btnPayes.Location = new Point(22, 286);
-            btnPayes.Margin = new Padding(6, 6, 6, 6);
+            btnPayes.Location = new Point(14, 179);
+            btnPayes.Margin = new Padding(4, 4, 4, 4);
             btnPayes.Name = "btnPayes";
-            btnPayes.Size = new Size(425, 341);
+            btnPayes.Size = new Size(262, 213);
             btnPayes.TabIndex = 0;
             btnPayes.Text = "Scones N Sweets";
             btnPayes.UseVisualStyleBackColor = false;
@@ -65,10 +65,10 @@
             btnRobertson.FlatStyle = FlatStyle.Flat;
             btnRobertson.Font = new Font("Georgia", 12F);
             btnRobertson.ForeColor = Color.FromArgb(92, 64, 51);
-            btnRobertson.Location = new Point(459, 286);
-            btnRobertson.Margin = new Padding(6, 4, 6, 4);
+            btnRobertson.Location = new Point(282, 179);
+            btnRobertson.Margin = new Padding(4, 2, 4, 2);
             btnRobertson.Name = "btnRobertson";
-            btnRobertson.Size = new Size(425, 341);
+            btnRobertson.Size = new Size(262, 213);
             btnRobertson.TabIndex = 1;
             btnRobertson.Text = "Pleasant Pastries";
             btnRobertson.UseVisualStyleBackColor = false;
@@ -82,10 +82,10 @@
             btnDaly.FlatStyle = FlatStyle.Flat;
             btnDaly.Font = new Font("Georgia", 12F);
             btnDaly.ForeColor = Color.FromArgb(92, 64, 51);
-            btnDaly.Location = new Point(893, 286);
-            btnDaly.Margin = new Padding(6, 4, 6, 4);
+            btnDaly.Location = new Point(550, 179);
+            btnDaly.Margin = new Padding(4, 2, 4, 2);
             btnDaly.Name = "btnDaly";
-            btnDaly.Size = new Size(425, 341);
+            btnDaly.Size = new Size(262, 213);
             btnDaly.TabIndex = 2;
             btnDaly.Text = "Olive Branch Bakes";
             btnDaly.UseVisualStyleBackColor = false;
@@ -96,10 +96,10 @@
             label1.AutoSize = true;
             label1.Font = new Font("Georgia", 28.2F, FontStyle.Bold);
             label1.ForeColor = Color.FromArgb(92, 64, 51);
-            label1.Location = new Point(22, 45);
-            label1.Margin = new Padding(6, 0, 6, 0);
+            label1.Location = new Point(14, 28);
+            label1.Margin = new Padding(4, 0, 4, 0);
             label1.Name = "label1";
-            label1.Size = new Size(935, 87);
+            label1.Size = new Size(580, 54);
             label1.TabIndex = 3;
             label1.Text = "Bakery Administration";
             // 
@@ -108,10 +108,10 @@
             label2.AutoSize = true;
             label2.Font = new Font("Georgia", 10F, FontStyle.Italic);
             label2.ForeColor = Color.FromArgb(92, 64, 51);
-            label2.Location = new Point(22, 247);
-            label2.Margin = new Padding(6, 0, 6, 0);
+            label2.Location = new Point(14, 154);
+            label2.Margin = new Padding(4, 0, 4, 0);
             label2.Name = "label2";
-            label2.Size = new Size(163, 31);
+            label2.Size = new Size(104, 20);
             label2.TabIndex = 4;
             label2.Text = "Jacob Payes";
             // 
@@ -120,10 +120,10 @@
             label3.AutoSize = true;
             label3.Font = new Font("Georgia", 10F, FontStyle.Italic);
             label3.ForeColor = Color.FromArgb(92, 64, 51);
-            label3.Location = new Point(459, 247);
-            label3.Margin = new Padding(6, 0, 6, 0);
+            label3.Location = new Point(282, 154);
+            label3.Margin = new Padding(4, 0, 4, 0);
             label3.Name = "label3";
-            label3.Size = new Size(217, 31);
+            label3.Size = new Size(137, 20);
             label3.TabIndex = 4;
             label3.Text = "Jared Robertson";
             // 
@@ -132,20 +132,20 @@
             label4.AutoSize = true;
             label4.Font = new Font("Georgia", 10F, FontStyle.Italic);
             label4.ForeColor = Color.FromArgb(92, 64, 51);
-            label4.Location = new Point(893, 247);
-            label4.Margin = new Padding(6, 0, 6, 0);
+            label4.Location = new Point(550, 154);
+            label4.Margin = new Padding(4, 0, 4, 0);
             label4.Name = "label4";
-            label4.Size = new Size(164, 31);
+            label4.Size = new Size(104, 20);
             label4.TabIndex = 4;
             label4.Text = "Ashlyn Daly";
             // 
             // lblUserName
             // 
             lblUserName.AutoSize = true;
-            lblUserName.Location = new Point(1068, 19);
-            lblUserName.Margin = new Padding(6, 0, 6, 0);
+            lblUserName.Location = new Point(657, 12);
+            lblUserName.Margin = new Padding(4, 0, 4, 0);
             lblUserName.Name = "lblUserName";
-            lblUserName.Size = new Size(0, 32);
+            lblUserName.Size = new Size(0, 20);
             lblUserName.TabIndex = 5;
             lblUserName.TextAlign = ContentAlignment.TopRight;
             // 
@@ -154,11 +154,11 @@
             btnLogout.BackColor = Color.FromArgb(92, 64, 51);
             btnLogout.Font = new Font("Georgia", 12F);
             btnLogout.ForeColor = Color.White;
-            btnLogout.Location = new Point(1068, 57);
-            btnLogout.Margin = new Padding(6, 6, 6, 6);
+            btnLogout.Location = new Point(657, 36);
+            btnLogout.Margin = new Padding(4, 4, 4, 4);
             btnLogout.Name = "btnLogout";
-            btnLogout.Size = new Size(251, 79);
-            btnLogout.TabIndex = 6;
+            btnLogout.Size = new Size(154, 49);
+            btnLogout.TabIndex = 3;
             btnLogout.Text = "Logout";
             btnLogout.UseVisualStyleBackColor = false;
             btnLogout.Click += btnLogout_Click;
@@ -169,18 +169,19 @@
             lblSub.BackColor = Color.Transparent;
             lblSub.Font = new Font("Georgia", 12F);
             lblSub.ForeColor = Color.FromArgb(92, 64, 51);
-            lblSub.Location = new Point(36, 132);
+            lblSub.Location = new Point(22, 82);
+            lblSub.Margin = new Padding(2, 0, 2, 0);
             lblSub.Name = "lblSub";
-            lblSub.Size = new Size(390, 38);
+            lblSub.Size = new Size(246, 24);
             lblSub.TabIndex = 7;
             lblSub.Text = "Select a bakery to manage.";
             // 
             // GroupAdminConsoleForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(255, 245, 230);
-            ClientSize = new Size(1393, 728);
+            ClientSize = new Size(857, 455);
             Controls.Add(lblSub);
             Controls.Add(btnLogout);
             Controls.Add(lblUserName);
@@ -192,7 +193,7 @@
             Controls.Add(btnRobertson);
             Controls.Add(btnPayes);
             FormBorderStyle = FormBorderStyle.FixedSingle;
-            Margin = new Padding(6, 6, 6, 6);
+            Margin = new Padding(4, 4, 4, 4);
             Name = "GroupAdminConsoleForm";
             Text = "Cookies, Cakes, & Croissants";
             ResumeLayout(false);
